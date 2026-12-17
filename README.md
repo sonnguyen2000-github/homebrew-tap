@@ -4,6 +4,7 @@
 
 ```sh
 brew tap sonnguyen2000-github/tap
+brew trust --cask sonnguyen2000-github/tap/draftback
 brew install --cask draftback
 ```
 

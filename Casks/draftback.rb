@@ -1,6 +1,6 @@
 cask "draftback" do
   version "0.1.0"
-  sha256 "7ecae07097f172b298608bda0ba12b2b412b099e80e8ca170192dbaeaa8a0c91"
+  sha256 "9ea33f375711dc7d3bc1924e4efd404d6204f10633c0ef63d950ad9b28e6e5ce"
 
   url "https://github.com/sonnguyen2000-github/draftback/releases/download/v#{version}/Draftback-v#{version}-macos-arm64.dmg"
   name "Draftback"
